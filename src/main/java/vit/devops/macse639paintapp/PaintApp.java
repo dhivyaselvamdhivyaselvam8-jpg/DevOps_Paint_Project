@@ -20,10 +20,13 @@ public class PaintApp {
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         frame.setVisible(true);
 
-        // Adding sample shapes (for testing)
+        // Add shapes
         canvas.addShape(new Circle(50, 50, 100));
         canvas.addShape(new RectangleShape(200, 50, 150, 100));
         canvas.addShape(new Line(50, 200, 300, 300));
     }
 }
+
+// Feature drawing implemented
+
 
