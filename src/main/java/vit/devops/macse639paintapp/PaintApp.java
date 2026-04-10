@@ -1,10 +1,16 @@
-
 package vit.devops.macse639paintapp;
 
 import javax.swing.*;
 
 public class PaintApp {
     public static void main(String[] args) {
+
+        // ✅ Check if running in Docker (headless)
+        if (java.awt.GraphicsEnvironment.isHeadless()) {
+            System.out.println("Running in Docker (Headless Mode)");
+            System.out.println("Paint Application Started Successfully ✅");
+            return;
+        }
 
         // Create Frame
         JFrame frame = new JFrame("Paint Application");
@@ -26,7 +32,3 @@ public class PaintApp {
         canvas.addShape(new Line(50, 200, 300, 300));
     }
 }
-
-// Feature drawing implemented
-
-

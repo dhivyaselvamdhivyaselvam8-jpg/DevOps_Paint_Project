@@ -11,5 +11,6 @@ class Circle extends Shape {
     @Override
     public void draw(java.awt.Graphics g) {
         g.drawOval(x, y, radius, radius);
+        System.out.println("");
     }
 }
